@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Brand Block 1: Blue interlocking square representing digital connection -->
+    <path
+        android:fillColor="#0288D1"
+        android:pathData="M32,32h24v24h-24z" />
+
+    <!-- Brand Block 2: Orange interlocking square representing bix play -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M52,52h24v24h-24z" />
+
+    <!-- Brand Accent Dot: Correct green scan feedback blix point -->
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M65,35a6,6 0 1,1 0,12 6,6 0 1,1 0,-12" />
+
+    <!-- Scanning Radar/QR crosshairs style indicator around the blocks -->
+    <path
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,34v-10h10" />
+        
+    <path
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M84,34v-10h-10" />
+        
+    <path
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,74v10h10" />
+        
+    <path
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M84,74v10h-10" />
+
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "BixCliQ",
+  "description": "BixCliQ is an offline-first assessment app by Learningbix for teachers. It maps standard QR codes to student IDs and detects answers via multi-option scanning using CameraX and ML Kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
